@@ -13,7 +13,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-import { describe, it, expect, TestType, Size, Level, beforeAll, beforeEach, afterEach, afterAll } from "../../../hypium/index";
+import { describe, it, expect, TestType, Size, Level, beforeAll, beforeEach, afterEach, afterAll } from "@ohos/hypium-static/src/main/indexStatic";
 import hilog from '@ohos.hilog';
 import Utils from './Util.test';
 import distributedDeviceManager from '@ohos.distributedDeviceManager';
@@ -21,7 +21,7 @@ import { BusinessError } from '@ohos.base';
 import abilityDelegatorRegistry from '@ohos.app.ability.abilityDelegatorRegistry';
 import { Driver, ON, MatchPattern } from '@ohos.UiTest';
 import abilityAccessCtrl, { Permissions, PermissionRequestResult, Context } from '@ohos.abilityAccessCtrl';
-import { Hypium } from "../../../hypium/index";
+import { Hypium } from "@ohos/hypium-static/src/main/indexStatic";
 import common from '@ohos.app.ability.common';
 import UIAbility from '@ohos.app.ability.UIAbility';
 

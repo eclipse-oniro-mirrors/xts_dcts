@@ -17,7 +17,7 @@
 import abilityDelegatorRegistry from '@ohos.app.ability.abilityDelegatorRegistry';
 import hilog from '@ohos.hilog'
 import Utils from './Util.test';
-import { describe, beforeAll, beforeEach, afterEach, afterAll, it, expect, TestType, Size, Level } from "../../../hypium"
+import { describe, beforeAll, beforeEach, afterEach, afterAll, it, expect, TestType, Size, Level } from "@ohos/hypium-static/src/main/indexStatic"
 import deviceManager from '@ohos.distributedDeviceManager';
 import continueManager from '@ohos.app.ability.continueManager';
 import util from '@ohos.util';

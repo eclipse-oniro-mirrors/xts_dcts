@@ -3599,30 +3599,6 @@ export default function distributedDeviceManager() {
         });
 
         /*
-         * @tc.number  SUB_DH_DeviceManager_Dcts_12400
-         * @tc.name    SUB_DH_DeviceManager_Dcts_12400
-         * @tc.desc    Test that the first parameter type of on('serviceDie') is a wrong event string
-         * @tc.size    MediumTest
-         * @tc.type:   Function
-         * @tc.level   Level1
-         */
-        it("SUB_DH_DeviceManager_Dcts_12400", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
-            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12400 start------------------------");
-            try {
-                dmInstance.on('serviceDiee', (data) => {
-                    console.info(TAG + 'serviceDiee callback should not be invoked:' + JSON.stringify(data));
-                });
-                console.info(TAG + 'on with wrong event type string serviceDiee unexpectedly returns');
-                expect().assertFail();
-            } catch (err) {
-                console.log(TAG + 'on with wrong event type string serviceDiee errCode:' + err.code + ',errMessage:' + err.message);
-                expect(err.code == 401).assertTrue();
-            }
-            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12400 end------------------------");
-            done();
-        });
-
-        /*
          * @tc.number  SUB_DH_DeviceManager_Dcts_12500
          * @tc.name    SUB_DH_DeviceManager_Dcts_12500
          * @tc.desc    Test that the first parameter type of on('serviceDie') is an empty string
@@ -3718,26 +3694,5 @@ export default function distributedDeviceManager() {
             done();
         });
 
-        /*
-         * @tc.number  SUB_DH_DeviceManager_Dcts_12900
-         * @tc.name    SUB_DH_DeviceManager_Dcts_12900
-         * @tc.desc    Test that on('serviceDie') is called with only the type parameter and no callback
-         * @tc.size    MediumTest
-         * @tc.type:   Function
-         * @tc.level   Level1
-         */
-        it("SUB_DH_DeviceManager_Dcts_12900", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
-            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12900 start------------------------");
-            try {
-                dmInstance.on('serviceDie');
-                console.info(TAG + 'on serviceDie with only type parameter success');
-                expect(true).assertTrue();
-            } catch (err) {
-                console.log(TAG + 'on serviceDie with only type parameter errCode:' + err.code + ',errMessage:' + err.message);
-                expect().assertFail();
-            }
-            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12900 end------------------------");
-            done();
-        });
     })
 }

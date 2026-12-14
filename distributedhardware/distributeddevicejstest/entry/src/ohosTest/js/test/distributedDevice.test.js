@@ -3371,5 +3371,328 @@ export default function distributedDeviceManager() {
             }
             console.info("-----------------SUB_DH_DeviceManager_Dcts_11300 end------------------------");
         });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_11400
+         * @tc.name    SUB_DH_DeviceManager_Dcts_11400
+         * @tc.desc    Test that the parameter bundleName of createDeviceManager is a number
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_11400", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11400 start------------------------");
+            try {
+                let dmInstanceNumber = deviceManager.createDeviceManager(123);
+                console.info(TAG + 'createDeviceManager with number unexpectedly returns:' + dmInstanceNumber);
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'createDeviceManager with number errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11400 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_11500
+         * @tc.name    SUB_DH_DeviceManager_Dcts_11500
+         * @tc.desc    Test that the parameter bundleName of createDeviceManager is a boolean
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_11500", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11500 start------------------------");
+            try {
+                let dmInstanceBoolean = deviceManager.createDeviceManager(true);
+                console.info(TAG + 'createDeviceManager with boolean unexpectedly returns:' + dmInstanceBoolean);
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'createDeviceManager with boolean errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11500 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_11600
+         * @tc.name    SUB_DH_DeviceManager_Dcts_11600
+         * @tc.desc    Test that the parameter bundleName of createDeviceManager is an object
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_11600", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11600 start------------------------");
+            try {
+                let dmInstanceObject = deviceManager.createDeviceManager({ bundleName: TEST_BUNDLE_NAME });
+                console.info(TAG + 'createDeviceManager with object unexpectedly returns:' + dmInstanceObject);
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'createDeviceManager with object errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11600 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_11700
+         * @tc.name    SUB_DH_DeviceManager_Dcts_11700
+         * @tc.desc    Test that the parameter bundleName of createDeviceManager is an array
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_11700", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11700 start------------------------");
+            try {
+                let dmInstanceArray = deviceManager.createDeviceManager([TEST_BUNDLE_NAME]);
+                console.info(TAG + 'createDeviceManager with array unexpectedly returns:' + dmInstanceArray);
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'createDeviceManager with array errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11700 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_11800
+         * @tc.name    SUB_DH_DeviceManager_Dcts_11800
+         * @tc.desc    Test that the parameter bundleName of createDeviceManager is a function
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_11800", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11800 start------------------------");
+            try {
+                let dmInstanceFunction = deviceManager.createDeviceManager(function () { return TEST_BUNDLE_NAME; });
+                console.info(TAG + 'createDeviceManager with function unexpectedly returns:' + dmInstanceFunction);
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'createDeviceManager with function errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11800 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_11900
+         * @tc.name    SUB_DH_DeviceManager_Dcts_11900
+         * @tc.desc    Test that the length of the bundleName of createDeviceManager is 1, the minimum valid boundary
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_11900", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11900 start------------------------");
+            let bundleNameMinLen = 'a';
+            console.info(TAG + 'createDeviceManager with 1-length bundleName, bundleName.length:' + bundleNameMinLen.length);
+            try {
+                let dmInstanceMinLen = deviceManager.createDeviceManager(bundleNameMinLen);
+                console.info(TAG + 'createDeviceManager with 1-length bundleName success');
+                expect(dmInstanceMinLen !== null && dmInstanceMinLen !== undefined).assertTrue();
+            } catch (err) {
+                console.log(TAG + 'createDeviceManager with 1-length bundleName errCode:' + err.code + ',errMessage:' + err.message);
+                expect().assertFail();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_11900 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_12000
+         * @tc.name    SUB_DH_DeviceManager_Dcts_12000
+         * @tc.desc    Test that the length of the bundleName of createDeviceManager is 255, the maximum valid boundary
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_12000", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12000 start------------------------");
+            let bundleNameMaxLen = 'a'.repeat(255);
+            console.info(TAG + 'createDeviceManager with 255-length bundleName, bundleName.length:' + bundleNameMaxLen.length);
+            try {
+                let dmInstanceMaxLen = deviceManager.createDeviceManager(bundleNameMaxLen);
+                console.info(TAG + 'createDeviceManager with 255-length bundleName success');
+                expect(dmInstanceMaxLen !== null && dmInstanceMaxLen !== undefined).assertTrue();
+            } catch (err) {
+                console.log(TAG + 'createDeviceManager with 255-length bundleName errCode:' + err.code + ',errMessage:' + err.message);
+                expect().assertFail();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12000 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_12100
+         * @tc.name    SUB_DH_DeviceManager_Dcts_12100
+         * @tc.desc    Test that the length of the bundleName of createDeviceManager is 256, exceeding the maximum boundary 255
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_12100", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12100 start------------------------");
+            let bundleNameOverLen = 'a'.repeat(256);
+            console.info(TAG + 'createDeviceManager with 256-length bundleName, bundleName.length:' + bundleNameOverLen.length);
+            try {
+                let dmInstanceOverLen = deviceManager.createDeviceManager(bundleNameOverLen);
+                console.info(TAG + 'createDeviceManager with 256-length bundleName unexpectedly returns:' + dmInstanceOverLen);
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'createDeviceManager with 256-length bundleName errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12100 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_12200
+         * @tc.name    SUB_DH_DeviceManager_Dcts_12200
+         * @tc.desc    Test that the parameter callback of getAvailableDeviceList is null
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_12200", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12200 start------------------------");
+            try {
+                dmInstance.getAvailableDeviceList(null);
+                console.info(TAG + 'getAvailableDeviceList with null callback unexpectedly returns');
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'getAvailableDeviceList with null callback errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12200 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_12300
+         * @tc.name    SUB_DH_DeviceManager_Dcts_12300
+         * @tc.desc    Test that the parameter callback of getAvailableDeviceList is undefined
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_12300", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12300 start------------------------");
+            try {
+                dmInstance.getAvailableDeviceList(undefined);
+                console.info(TAG + 'getAvailableDeviceList with undefined callback unexpectedly returns');
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'getAvailableDeviceList with undefined callback errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12300 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_12500
+         * @tc.name    SUB_DH_DeviceManager_Dcts_12500
+         * @tc.desc    Test that the first parameter type of on('serviceDie') is an empty string
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_12500", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12500 start------------------------");
+            try {
+                dmInstance.on('', (data) => {
+                    console.info(TAG + 'empty type callback should not be invoked:' + JSON.stringify(data));
+                });
+                console.info(TAG + 'on with empty event type string unexpectedly returns');
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'on with empty event type string errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12500 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_12600
+         * @tc.name    SUB_DH_DeviceManager_Dcts_12600
+         * @tc.desc    Test that the first parameter type of on('serviceDie') is a number
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_12600", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12600 start------------------------");
+            try {
+                dmInstance.on(123, (data) => {
+                    console.info(TAG + 'number type callback should not be invoked:' + JSON.stringify(data));
+                });
+                console.info(TAG + 'on with number event type unexpectedly returns');
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'on with number event type errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12600 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_12700
+         * @tc.name    SUB_DH_DeviceManager_Dcts_12700
+         * @tc.desc    Test that the first parameter type of on('serviceDie') is a string longer than 255 characters
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_12700", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12700 start------------------------");
+            let typeOverLen = 'a'.repeat(256);
+            console.info(TAG + 'on with 256-length event type, type.length:' + typeOverLen.length);
+            try {
+                dmInstance.on(typeOverLen, (data) => {
+                    console.info(TAG + 'over-length type callback should not be invoked:' + JSON.stringify(data));
+                });
+                console.info(TAG + 'on with 256-length event type unexpectedly returns');
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'on with 256-length event type errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12700 end------------------------");
+            done();
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_12800
+         * @tc.name    SUB_DH_DeviceManager_Dcts_12800
+         * @tc.desc    Test that the second parameter callback of on('serviceDie') is a number
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_12800", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12800 start------------------------");
+            try {
+                dmInstance.on('serviceDie', 123);
+                console.info(TAG + 'on serviceDie with number callback unexpectedly returns');
+                expect().assertFail();
+            } catch (err) {
+                console.log(TAG + 'on serviceDie with number callback errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_12800 end------------------------");
+            done();
+        });
+
     })
 }

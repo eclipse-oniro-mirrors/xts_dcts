@@ -3694,5 +3694,95 @@ export default function distributedDeviceManager() {
             done();
         });
 
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_12900
+         * @tc.name    getAvailableDeviceList callback is null
+         * @tc.desc    Function test
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_12900", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info("-----------------SUB_DH_DeviceManager_Dcts_12900 start------------------------");
+            try {
+                dmInstance.getAvailableDeviceList(null);
+                console.info("getAvailableDeviceList with null callback should throw");
+                expect().assertFail();
+                done();
+            } catch (err) {
+                console.error("getAvailableDeviceList null callback errCode:" + err.code + ",errMessage:" + err.message);
+                expect(err.code == 401).assertTrue();
+                done();
+            }
+            console.info("-----------------SUB_DH_DeviceManager_Dcts_12900 end------------------------");
+        })
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_13000
+         * @tc.name    getAvailableDeviceList callback is undefined
+         * @tc.desc    Function test
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_13000", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info("-----------------SUB_DH_DeviceManager_Dcts_13000 start------------------------");
+            try {
+                dmInstance.getAvailableDeviceList(undefined);
+                console.info("getAvailableDeviceList with undefined callback should throw");
+                expect().assertFail();
+                done();
+            } catch (err) {
+                console.error("getAvailableDeviceList undefined callback errCode:" + err.code + ",errMessage:" + err.message);
+                expect(err.code == 401).assertTrue();
+                done();
+            }
+            console.info("-----------------SUB_DH_DeviceManager_Dcts_13000 end------------------------");
+        })
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_13100
+         * @tc.name    on serviceDie callback is null
+         * @tc.desc    Function test
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_13100", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_13100 start------------------------");
+            try {
+                dmInstance.on('serviceDie', null);
+                console.info(TAG + 'on serviceDie with null callback');
+                done();
+            } catch (err) {
+                console.log(TAG + 'on serviceDie with null callback errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+                done();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_13100 end------------------------");
+        });
+
+        /*
+         * @tc.number  SUB_DH_DeviceManager_Dcts_13200
+         * @tc.name    on serviceDie callback is undefined
+         * @tc.desc    Function test
+         * @tc.size    MediumTest
+         * @tc.type:   Function
+         * @tc.level   Level1
+         */
+        it("SUB_DH_DeviceManager_Dcts_13200", TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL0, async function (done) {
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_13200 start------------------------");
+            try {
+                dmInstance.on('serviceDie', undefined);
+                console.info(TAG + 'on serviceDie with undefined callback');
+                done();
+            } catch (err) {
+                console.log(TAG + 'on serviceDie with undefined callback errCode:' + err.code + ',errMessage:' + err.message);
+                expect(err.code == 401).assertTrue();
+                done();
+            }
+            console.info(TAG + "-----------------SUB_DH_DeviceManager_Dcts_13200 end------------------------");
+        });
+
     })
 }

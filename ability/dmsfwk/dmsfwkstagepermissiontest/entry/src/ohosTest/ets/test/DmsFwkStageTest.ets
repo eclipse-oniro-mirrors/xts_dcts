@@ -3510,5 +3510,179 @@ export default function DmsFwkStageTest() {
         console.info("---------------SUB_DMS_StandardOs_collaboration_abilityConnectionManager_destroyAbilityConnectionSession_0400 is end--------------- ")
         done();
       });
+
+    /*
+    * @tc.number  SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_connect_callback_undefined_0100
+    * @tc.name    abilityConnectionManager.off connect callback is undefined
+    * @tc.desc    Function test
+    * @tc.level   3
+    */
+    it("SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_connect_callback_undefined_0100",
+      TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL3, async (done: Function) => {
+        console.info("---------------SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_connect_callback_undefined_0100 is start---------------")
+        let TAG = 'SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_connect_callback_undefined_0100';
+        try {
+          abilityConnectionManager.off("connect", sessionId, undefined);
+          console.log(TAG + 'abilityConnectionManager.off connect callback undefined');
+        } catch (error) {
+          console.log(TAG + ' abilityConnectionManager.off connect callback undefined error is ' + error.code);
+          expect(error.code == 401).assertTrue();
+        }
+        console.info("---------------SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_connect_callback_undefined_0100 is end--------------- ")
+        done();
+      });
+
+    /*
+    * @tc.number  SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_disconnect_callback_undefined_0100
+    * @tc.name    abilityConnectionManager.off disconnect callback is undefined
+    * @tc.desc    Function test
+    * @tc.level   3
+    */
+    it("SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_disconnect_callback_undefined_0100",
+      TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL3, async (done: Function) => {
+        console.info("---------------SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_disconnect_callback_undefined_0100 is start---------------")
+        let TAG = 'SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_disconnect_callback_undefined_0100';
+        try {
+          abilityConnectionManager.off("disconnect", sessionId, undefined);
+          console.log(TAG + 'abilityConnectionManager.off disconnect callback undefined');
+        } catch (error) {
+          console.log(TAG + ' abilityConnectionManager.off disconnect callback undefined error is ' + error.code);
+          expect(error.code == 401).assertTrue();
+        }
+        console.info("---------------SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_disconnect_callback_undefined_0100 is end--------------- ")
+        done();
+      });
+
+    /*
+    * @tc.number  SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_receiveMessage_callback_undefined_0100
+    * @tc.name    abilityConnectionManager.off receiveMessage callback is undefined
+    * @tc.desc    Function test
+    * @tc.level   3
+    */
+    it("SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_receiveMessage_callback_undefined_0100",
+      TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL3, async (done: Function) => {
+        console.info("---------------SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_receiveMessage_callback_undefined_0100 is start---------------")
+        let TAG = 'SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_receiveMessage_callback_undefined_0100';
+        try {
+          abilityConnectionManager.off("receiveMessage", sessionId, undefined);
+          console.log(TAG + 'abilityConnectionManager.off receiveMessage callback undefined');
+        } catch (error) {
+          console.log(TAG + ' abilityConnectionManager.off receiveMessage callback undefined error is ' + error.code);
+          expect(error.code == 401).assertTrue();
+        }
+        console.info("---------------SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_receiveMessage_callback_undefined_0100 is end--------------- ")
+        done();
+      });
+
+    /*
+    * @tc.number  SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_receiveData_callback_undefined_0100
+    * @tc.name    abilityConnectionManager.off receiveData callback is undefined
+    * @tc.desc    Function test
+    * @tc.level   3
+    */
+    it("SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_receiveData_callback_undefined_0100",
+      TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL3, async (done: Function) => {
+        console.info("---------------SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_receiveData_callback_undefined_0100 is start---------------")
+        let TAG = 'SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_receiveData_callback_undefined_0100';
+        try {
+          abilityConnectionManager.off("receiveData", sessionId, undefined);
+          console.log(TAG + 'abilityConnectionManager.off receiveData callback undefined');
+        } catch (error) {
+          console.log(TAG + ' abilityConnectionManager.off receiveData callback undefined error is ' + error.code);
+          expect(error.code == 401).assertTrue();
+        }
+        console.info("---------------SUB_DMS_StandardOs_collaboration_abilityConnectionManager_off_receiveData_callback_undefined_0100 is end--------------- ")
+        done();
+      });
+
+    /*
+    * @tc.number  SUB_DMS_StandardOs_collaboration_continueManager_on_callback_null_0100
+    * @tc.name    continueManager.on prepareContinue callback is null
+    * @tc.desc    Function test
+    * @tc.level   3
+    */
+    it("SUB_DMS_StandardOs_collaboration_continueManager_on_callback_null_0100",
+      TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL3, async (done: Function) => {
+        console.info("---------------SUB_DMS_StandardOs_collaboration_continueManager_on_callback_null_0100 is start---------------")
+        let TAG = 'SUB_DMS_StandardOs_collaboration_continueManager_on_callback_null_0100';
+        let context: common.UIAbilityContext | undefined = AppStorage.get('TestAbilityContext') as common.UIAbilityContext
+        try {
+          continueManager.on('prepareContinue', context, null);
+          console.log(TAG + 'continueManager.on callback null should throw');
+          expect().assertFail();
+        } catch (error) {
+          console.log(TAG + ' continueManager.on callback null error is ' + error.code);
+          expect(error.code == 401).assertTrue();
+        }
+        console.info("---------------SUB_DMS_StandardOs_collaboration_continueManager_on_callback_null_0100 is end--------------- ")
+        done();
+      });
+
+    /*
+    * @tc.number  SUB_DMS_StandardOs_collaboration_continueManager_on_callback_undefined_0100
+    * @tc.name    continueManager.on prepareContinue callback is undefined
+    * @tc.desc    Function test
+    * @tc.level   3
+    */
+    it("SUB_DMS_StandardOs_collaboration_continueManager_on_callback_undefined_0100",
+      TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL3, async (done: Function) => {
+        console.info("---------------SUB_DMS_StandardOs_collaboration_continueManager_on_callback_undefined_0100 is start---------------")
+        let TAG = 'SUB_DMS_StandardOs_collaboration_continueManager_on_callback_undefined_0100';
+        let context: common.UIAbilityContext | undefined = AppStorage.get('TestAbilityContext') as common.UIAbilityContext
+        try {
+          continueManager.on('prepareContinue', context, undefined);
+          console.log(TAG + 'continueManager.on callback undefined should throw');
+          expect().assertFail();
+        } catch (error) {
+          console.log(TAG + ' continueManager.on callback undefined error is ' + error.code);
+          expect(error.code == 401).assertTrue();
+        }
+        console.info("---------------SUB_DMS_StandardOs_collaboration_continueManager_on_callback_undefined_0100 is end--------------- ")
+        done();
+      });
+
+    /*
+    * @tc.number  SUB_DMS_StandardOs_collaboration_continueManager_off_callback_null_0100
+    * @tc.name    continueManager.off prepareContinue callback is null
+    * @tc.desc    Function test
+    * @tc.level   3
+    */
+    it("SUB_DMS_StandardOs_collaboration_continueManager_off_callback_null_0100",
+      TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL3, async (done: Function) => {
+        console.info("---------------SUB_DMS_StandardOs_collaboration_continueManager_off_callback_null_0100 is start---------------")
+        let TAG = 'SUB_DMS_StandardOs_collaboration_continueManager_off_callback_null_0100';
+        let context: common.UIAbilityContext | undefined = AppStorage.get('TestAbilityContext') as common.UIAbilityContext
+        try {
+          continueManager.off('prepareContinue', context, null);
+          console.log(TAG + 'continueManager.off callback null');
+        } catch (error) {
+          console.log(TAG + ' continueManager.off callback null error is ' + error.code);
+          expect(error.code == 401).assertTrue();
+        }
+        console.info("---------------SUB_DMS_StandardOs_collaboration_continueManager_off_callback_null_0100 is end--------------- ")
+        done();
+      });
+
+    /*
+    * @tc.number  SUB_DMS_StandardOs_collaboration_continueManager_off_callback_undefined_0100
+    * @tc.name    continueManager.off prepareContinue callback is undefined
+    * @tc.desc    Function test
+    * @tc.level   3
+    */
+    it("SUB_DMS_StandardOs_collaboration_continueManager_off_callback_undefined_0100",
+      TestType.FUNCTION | Size.MEDIUMTEST | Level.LEVEL3, async (done: Function) => {
+        console.info("---------------SUB_DMS_StandardOs_collaboration_continueManager_off_callback_undefined_0100 is start---------------")
+        let TAG = 'SUB_DMS_StandardOs_collaboration_continueManager_off_callback_undefined_0100';
+        let context: common.UIAbilityContext | undefined = AppStorage.get('TestAbilityContext') as common.UIAbilityContext
+        try {
+          continueManager.off('prepareContinue', context, undefined);
+          console.log(TAG + 'continueManager.off callback undefined');
+        } catch (error) {
+          console.log(TAG + ' continueManager.off callback undefined error is ' + error.code);
+          expect(error.code == 401).assertTrue();
+        }
+        console.info("---------------SUB_DMS_StandardOs_collaboration_continueManager_off_callback_undefined_0100 is end--------------- ")
+        done();
+      });
   })
 }

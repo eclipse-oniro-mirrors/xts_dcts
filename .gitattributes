@@ -1,0 +1,48 @@
+# xts_dcts .gitattributes
+
+# Text files: normalize line endings to LF in repo and working tree
+*.ets text eol=lf
+*.ats text eol=lf
+*.ts text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.cpp text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.gn text eol=lf
+*.gni text eol=lf
+*.json text eol=lf
+*.json5 text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.hml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.xml text eol=lf
+*.py text eol=lf
+*.yaml text eol=lf
+*.sh text eol=lf
+*.patch text eol=lf
+*.clang-format text eol=lf
+*.clang-tidy text eol=lf
+*.clangd text eol=lf
+.gitignore text eol=lf
+
+# Windows-only scripts: keep CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Large binaries: track with Git LFS (kept as generic patterns for
+# files that may be added later; none currently exist in xts_dcts)
+*.tgz filter=lfs diff=lfs merge=lfs -text
+*.trp filter=lfs diff=lfs merge=lfs -text
+*.har filter=lfs diff=lfs merge=lfs -text
+*.jar filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.dylib filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
+*.a filter=lfs diff=lfs merge=lfs -text
+*.so filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.dll filter=lfs diff=lfs merge=lfs -text

@@ -28,7 +28,7 @@
     "abilities": [
       {
         "name": "EntryAbility",
-        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "srcEntry": "./ets/entryability/EntryAbility.ats",
         "description": "$string:EntryAbility_desc",
         "icon": "$media:layered_image",
         "label": "$string:EntryAbility_label",
@@ -50,7 +50,7 @@
     "extensionAbilities": [
       {
         "name": "ServiceAbility",
-        "srcEntry": "./ets/serviceability/ServiceAbility.ets",
+        "srcEntry": "./ets/serviceability/ServiceAbility.ats",
         "label": "$string:serviceability_label",
         "description": "$string:description_serviceability",
         "type": "service",
@@ -58,7 +58,7 @@
       },
       {
         "name": "ServiceAsyncAbility",
-        "srcEntry": "./ets/ServiceAsyncAbility/ServiceAsyncAbility.ets",
+        "srcEntry": "./ets/ServiceAsyncAbility/ServiceAsyncAbility.ats",
         "label": "$string:serviceability_label",
         "description": "$string:description_serviceability",
         "type": "service",
@@ -66,7 +66,7 @@
       },
       {
         "name": "ServiceAsyncCallingInfoAbility",
-        "srcEntry": "./ets/ServiceAsyncCallingInfoAbility/ServiceAsyncCallingInfoAbility.ets",
+        "srcEntry": "./ets/ServiceAsyncCallingInfoAbility/ServiceAsyncCallingInfoAbility.ats",
         "label": "$string:serviceability_label",
         "description": "$string:description_serviceability",
         "type": "service",
